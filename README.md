@@ -43,6 +43,9 @@ To train the model, run:
 sbatch slurm/train.sh
 ```
 
+### Fine-tuning
+To adapt BioCLIP 2 to your own images, see the [fine-tuning guide](docs/fine-tuning.md). It covers hardware, preparing a small dataset as a CSV file, and training on a single GPU.
+
 ### Evaluation
 **Species classification**
 
